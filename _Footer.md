@@ -1,0 +1,1 @@
+无需翻墙，在线安装 Appium：https://testerhome.com/topics/6230
